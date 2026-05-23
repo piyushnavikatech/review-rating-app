@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #ffffff;
+  color: #111111;
+  font-family: "Poppins", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.gradient-button {
+  background: linear-gradient(135deg, #d700ff 0%, #3427d9 100%);
+}
+
+.soft-shadow {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.modal-art {
+  background:
+    radial-gradient(circle at 16% 12%, #5b19e6 0 56px, transparent 57px),
+    radial-gradient(circle at 31% -5%, #c7b3f2 0 72px, transparent 73px),
+    #ffffff;
+}
